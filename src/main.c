@@ -28,7 +28,7 @@ music_player_state_t* music_player_get_state(void) {
 static const plugin_info_t plugin_info = {
     .name = "Music Player",
     .slug = "at.cavac.musicplayer",
-    .version = "1.0.0",
+    .version = "3.0.0",
     .author = "Rene Schickbauer",
     .description = "Background MP3 music player",
     .api_version = TANMATSU_PLUGIN_API_VERSION,
@@ -170,7 +170,6 @@ static const plugin_entry_t entry = {
     .menu_render = NULL,
     .menu_select = NULL,
     .service_run = plugin_service_run,
-    .hook_event = NULL,
 };
 
 // Register this plugin with the host

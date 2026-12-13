@@ -47,6 +47,9 @@ install: build
 	@cp $(BUILD_DIR)/$(PLUGIN_NAME).plugin $(DEST)/$(APP_SLUG_NAME)/
 	@cp metadata/plugin.json $(DEST)/$(APP_SLUG_NAME)/
 	@cp metadata/metadata.json $(DEST)/$(APP_SLUG_NAME)/
+	@cp metadata/icon16.png $(DEST)/$(APP_SLUG_NAME)/
+	@cp metadata/icon32.png $(DEST)/$(APP_SLUG_NAME)/
+	@cp metadata/icon64.png $(DEST)/$(APP_SLUG_NAME)/
 	badgefs -u $(BADGEDIR)
 	@echo "Installed to $(DEST)/$(APP_SLUG_NAME)/"
 
